@@ -1,0 +1,38 @@
+# Gradle / Android
+.gradle/
+.kotlin/
+**/build/
+local.properties
+
+# Android artifacts
+*.apk
+*.aab
+*.ap_
+*.aar
+
+# Signing / secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.properties.secret
+.env
+.env.*
+!.env.example
+google-services.json
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Native / generated
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Logs / scratch
+*.log
+releases/

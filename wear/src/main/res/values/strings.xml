@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Habit Watch</string>
+    <string name="tile_name">Habit Tracker</string>
+    <string name="tile_empty">No habits yet</string>
+    <string name="tile_syncing">Syncing...</string>
+    <string name="tile_sync_error">Tap to retry</string>
+</resources>

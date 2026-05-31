@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Habit Tracker</string>
+    <string name="reminder_channel_name">Habit Reminders</string>
+    <string name="reminder_channel_description">Notifications reminding you to complete your habits</string>
+    <string name="reminder_title">Time for your habits!</string>
+    <string name="reminder_text">You have %d pending habit(s) to complete</string>
+</resources>
